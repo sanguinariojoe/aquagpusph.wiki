@@ -13,6 +13,6 @@ The main features of AQUAgpusph are:
 
 ## First steps with AQUAgpusph
 
-You may start learning how to [download and install](install) AQUAgpusph.
+You may start learning how to [download and install](install) AQUAgpusph. After that you may want top take a look to the [examples](examples).
 
-Then you can read about the [examples](examples).
+Of course, you may be interested on the [theoretical aspects of the model](theory/home).
