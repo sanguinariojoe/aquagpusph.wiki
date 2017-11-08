@@ -15,4 +15,4 @@ The main features of AQUAgpusph are:
 
 You may start learning how to [download and install](install) AQUAgpusph. After that you may want top take a look to the [examples](examples).
 
-Of course, you may be interested on the [theoretical aspects of the model](Theoretical-aspects).
+Of course, you may be interested on the [theoretical aspects of the model](theory/home).
