@@ -47,4 +47,37 @@ with $`\mathbf{n}`$ the outward pointing normal at the ball edge, $`\partial \Om
 \langle \nabla f(\mathbf{x}) \rangle = \int_\Omega f(\mathbf{y}) \nabla W(\mathbf{y} - \mathbf{x}) d\mathbf{y}.
 ```
 
+## Boundaries
+
+When the SPH convolution is practised close enough to the boundary, the compact support $`\Omega`$ is split in 2 subdomains $`\bar{\Omega}`$ and $`\Omega^{*}`$, as depicted in the following figure:
+
+![boundary.svg](/uploads/39d7568c55dd8a60fd78d0d1c6279694/boundary.svg)
+
+Indeed, just the integral along $`\bar{\Omega}`$ is known, requiring a way to approximate the integral along the subdomain $`\Omega^{*}`$, which in the context of SPH is equivalent to the Boundary Condition (BC) imposition. While for the [free surface BC](sph/boundaries/bi) just the truncated domain can be considered (see [Colagrossi et al. (2009)][2]), in case of solid boundaries one of the following techniques should be applied:
+
+* [Fluid extensions/Ghost Particles](sph/bc/gp)
+* [Boundary integrals](sph/bc/bi)
+* [Potential forces/elastic bounce](sph/bc/elasticBounce)
+
+In AQUAgpusph some other [BCs](sph/bc/home) have been implemented as well.
+
+# Discrete SPH model
+
+For practical purposes, the integrals are numerically solved by means of the discretization of the volume in a set of particles which transport the intensive properties of the fluid in a Lagragian way. Therefore, the convolution of an arbitrary scalar or vectorial field $`f`$, for a generic i-th particle, can be rewritten as follows:
+
+```math
+\langle f(\mathbf{r}_i) \rangle = \sum_{j \in \Omega} f(\mathbf{r}_j) W(\mathbf{r}_j - \mathbf{r}_i) \frac{m_j}{\rho_j},
+```
+
+with $`\mathbf{r}_i`$ the position of a generic i-th particle, and $`m_i, \rho_i`$ its mass and density respectively. Notice that notation is abused in regards the sumation domain, such that $`j \in \Omega`$ refers to all the j-th particles inside of the compact support $`\Omega`$ centered in $`\mathbf{r}_i`$, the so-called neighbours.
+
+Of course, the discretazion can be equally applied to the SPH differential operators convolution:
+
+```math
+\langle \nabla f(\mathbf{r}_i) \rangle = \sum_{j \in \Omega} f(\mathbf{r}_j) \nabla W(\mathbf{r}_j - \mathbf{r_i}) \frac{m_j}{\rho_j}.
+```
+
+Again, expression above cannot be applied if the integration compact support is truncated, requiring a [BC](sph/bc/home).
+
 [1]: https://doi.org/10.1111/j.1365-2966.2012.21439.x
+[2]: https://doi.org/10.1103/PhysRevE.79.056701
