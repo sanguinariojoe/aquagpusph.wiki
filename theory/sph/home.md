@@ -53,13 +53,13 @@ When the SPH convolution is practised close enough to the boundary, the compact 
 
 ![boundary.svg](/uploads/39d7568c55dd8a60fd78d0d1c6279694/boundary.svg)
 
-Indeed, just the integral along $`\bar{\Omega}`$ is known, requiring a way to approximate the integral along the subdomain $`\Omega^{*}`$, which in the context of SPH is equivalent to the Boundary Condition (BC) imposition. While for the [free surface BC](sph/boundaries/bi) just the truncated domain can be considered (see [Colagrossi et al. (2009)][2]), in case of solid boundaries one of the following techniques should be applied:
+Indeed, just the integral along $`\bar{\Omega}`$ is known, requiring a way to approximate the integral along the subdomain $`\Omega^{*}`$, which in the context of SPH is equivalent to the Boundary Condition (BC) imposition. While for the [free surface BC](theory/sph/bc/fs) just the truncated domain can be considered (see [Colagrossi et al. (2009)][2]), in case of solid boundaries one of the following techniques should be applied:
 
-* [Fluid extensions/Ghost Particles](sph/bc/gp)
-* [Boundary integrals](sph/bc/bi)
-* [Potential forces/elastic bounce](sph/bc/elasticBounce)
+* [Fluid extensions/Ghost Particles](theory/sph/bc/gp)
+* [Boundary integrals](theory/sph/bc/bi)
+* [Potential forces/elastic bounce](theory/sph/bc/elasticBounce)
 
-In AQUAgpusph some other [BCs](sph/bc/home) have been implemented as well.
+In AQUAgpusph some other [BCs](theory/sph/bc/home) have been implemented as well.
 
 # Discrete SPH model
 
@@ -77,7 +77,7 @@ Of course, the discretazion can be equally applied to the SPH differential opera
 \langle \nabla f(\mathbf{r}_i) \rangle = \sum_{j \in \Omega} f(\mathbf{r}_j) \nabla W(\mathbf{r}_j - \mathbf{r_i}) \frac{m_j}{\rho_j}.
 ```
 
-Again, expression above cannot be applied if the integration compact support is truncated, requiring a [BC](sph/bc/home).
+Again, expression above cannot be applied if the integration compact support is truncated, requiring a [BC](theory/sph/bc/home).
 
 [1]: https://doi.org/10.1111/j.1365-2966.2012.21439.x
 [2]: https://doi.org/10.1103/PhysRevE.79.056701
