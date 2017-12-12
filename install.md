@@ -79,7 +79,7 @@ Which is installing the software package at `/usr/share/aquagpusph` folder, the 
 
 # Old versions
 
-Several stable versions of AQUAgpusph have been released in the past, that can be downloaded. You are warned that, due to the fast evolution of AQUAgpusph, its dependencies, and the SPH methodology in general, such versions may not work fine with latest GNU/Linux Distributions, or have several inconsistencies in the formulation implemented.
+Several stable versions of AQUAgpusph have been released in the past, that can be downloaded. You are warned that, due to the fast evolution of AQUAgpusph, its dependencies and the SPH methodology in general, such versions may not work fine with latest GNU/Linux Distributions, or have several inconsistencies in the formulation implemented.
 
 The old versions are stored in Git tags, such that the same process described above can be followed, changing to the convenient branch before compiling the package.
 
