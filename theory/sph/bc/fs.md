@@ -90,4 +90,4 @@ The most tipical exception is the case of 2 phases with a big density ratio,
 in which density diffusion should be taken into account.
 In such a case, a variable kernel length, $`h`$, should be considered to avoid
 dramatically large numbers of neighbours, requiring a special formulation as
-described by [Zisis et al.](https://doi.org/).
+described by [Zisis (2017)](https://pure.tue.nl/ws/files/69766476/20170627_Zisis.pdf).
