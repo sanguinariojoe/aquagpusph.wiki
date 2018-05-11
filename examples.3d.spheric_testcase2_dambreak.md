@@ -169,3 +169,16 @@ __kernel void entry(const __global int* imove,
     h_sensor_z[i] = r[i].z + 0.5f * dr;
 }
 ```
+
+## Results
+
+Following you can see the pressure and wave height results, compared with the experimentally obtained:
+
+![Press](https://gitlab.com/sanguinariojoe/aquagpusph/wikis/images/spheric_testcase2_dambreak_p.png)
+![Height](https://gitlab.com/sanguinariojoe/aquagpusph/wikis/images/spheric_testcase2_dambreak_h.png)
+
+There is also a [video of the already ran simulation](http://canal.etsin.upm.es/aquagpusph/gallery/picture.php?/12/category/4). As can be appreciated, the results have in general a good level of agreement, with some noticeable discrepancies at the end of the simulation (second wave impact), where the phenomena seems to be delayed, with some overestimated pressures.
+
+## Conclusions
+
+In most CFD codes, either wave height sensors are implemented "out of the box", or quite invasive modifications into the kernel should be carried out. Along this line, this is a great example of the extensibility features of AQUAgpusph. Notice that implementing wave height probes requires just 26 lines of OpenCL code and 33 lines of XML code (the comments and blank lines are excluded).
