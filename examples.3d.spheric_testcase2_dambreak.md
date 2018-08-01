@@ -19,15 +19,15 @@ For further details see the [official validation test web page](http://spheric-s
 * n ≈ 100000
 * Δr = 1.9x10-2m
 * h / Δr = 2
-* α = 0.001
+* α = 0
 * δ = 1.0
-* cs = 45m/s
-* Δt = 1.6x10-4
+* cs = 40m/s
+* Δt = 1.9x10-4
 * BCs: Boundary Integral
 
 ## Sensors setup
 
-This is in fact a pretty standard simulation. However, 2 kind of sensors should be used for the pressure and the wave height respectively. Former type of sensors are supported in AQUAgpusph, providing friendly tools to add them. Indeed you only need to create a different particles set with just 8 particles, request a report on top of it:
+This is in fact a pretty standard simulation. However, 2 kind of sensors should be used for the pressure and the wave height respectively. Former type of sensors are supported in AQUAgpusph "out of the box", providing friendly tools to apply them. Indeed you only need to create a different particles set with just 8 particles, subsequently requesting a report on top of it:
 
 ```xml
 <ParticlesSet n="8">
@@ -47,9 +47,9 @@ This is in fact a pretty standard simulation. However, 2 kind of sensors should 
 
 Conversely, AQUAgpusph is not providing tools to measure wave height. The following approach is considered for each wave height sensor:
 
-1. We fix the coordinates were we want to measure the wave height. Since all the sensors are in y = 0, we just need to set x
-2. With an OpenCL kernel called **h_sensor.cl** we copy all the particles z coordinates, setting later z=0 for all the particles far away of the x, y coordiantes of the sensor
-3. Finally we reduce the z coordinates computing the maximum value
+1. We fix the coordinates were we are committed to measure the wave height
+2. Within an OpenCL kernel named **h_sensor.cl** we copy all the particles z coordinates, setting later z=0 for all the particles far away of the x, y coordinates of the sensor
+3. Finally we reduce the z coordinates to the maximum value
 
 To do that we need to add the following XML code to the simulation setup:
 
@@ -181,4 +181,4 @@ There is also a [video of the already ran simulation](http://canal.etsin.upm.es/
 
 ## Conclusions
 
-In most CFD codes, either wave height sensors are implemented "out of the box", or quite invasive modifications into the kernel should be carried out. Along this line, this is a great example of the extensibility features of AQUAgpusph. Notice that implementing wave height probes requires just 26 lines of OpenCL code and 33 lines of XML code (the comments and blank lines are excluded).
+In most CFD codes, either wave height sensors are implemented "out of the box", or quite invasive modifications into the kernel should be carried out. Along this line, this is a great example of the extensibility features of AQUAgpusph. Notice that implementing wave height probes requires just 26 lines of OpenCL code and 33 lines of XML code (comments and blank lines are excluded).
