@@ -1,4 +1,4 @@
-# SPHERIC validation test number 6
+# SPHERIC validation test number 9
 
 ## Introduction
 
