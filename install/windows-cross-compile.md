@@ -33,6 +33,7 @@ yaourt -Sy --aur mingw-w64-gcc
 This would take a long time... Be patient... Anyway, you can modify yaourt to [don't ask so many questions](http://kissmyarch.blogspot.com/2012/05/two-simple-yaourt-tips.html), and to [use multi-core](http://www.cupoflinux.com/SBB/index.php?topic=1983.0).
 
 ```
-yaourt -Sy --aur mingw-w64-python mingw-w64-xerces-c mingw-w64-muparser mingw-w64-llvm mingw-w64-clang mingw-w64-vtk mingw-w64-ncurses
+yaourt -Sy --aur mingw-w64-python mingw-w64-xerces-c mingw-w64-muparser \
+mingw-w64-llvm mingw-w64-clang mingw-w64-vtk mingw-w64-ncurses
 ```
 
