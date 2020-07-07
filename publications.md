@@ -19,7 +19,7 @@ Cercos-Pita, J. L., Antuono, M., Colagrossi, A., & Souto-Iglesias, A. (2017). SP
 Bulian, G., & Cercos-Pita, J. L. (2018). Co-simulation of ship motions and sloshing in tanks. *Ocean Engineering*, 152, 353-376.
 
 Calderon-Sanchez, J., Cercos-Pita, J. L., & Duque, D. (2019). A geometric formulation of the Shepard renormalization factor. *Computers & Fluids*, 183, 16-27.
-http://www.concursosoftwarelibre.org/1314/proyectos/49.html
+
 ## PhD Thesis
 
 Cercos-Pita, J. L. (2016). A novel generalized diffusive SPH model: Theoretical analysis and 3D HPC implementation. *Universidad Politécnica De Madrid*.
@@ -34,7 +34,7 @@ Rey-Villaverde, A., Cercós, J. L., Souto-Iglesias, A., & González, L. M. (2011
 
 Pérez-Rojas, L., & Cercos-Pita, J. (2012, September). 3D GPU SPH analysis of coupled sloshing and roll motion. In *11th International Conference on Stability of Ships and Ocean Vehicles* (STAB 2012).
 
-Barrera, G., Dinoihttp://www.concursosoftwarelibre.org/1314/proyectos/49.html, P., Cercos, J., Gonzalez, L., Guerrero, A., Beltran, F., & Moreno, A. (2013). Analysis of Seismic Sloshing of Coolant in the ELSY-LFR. In *39 Annual Meeting of Spanish Nuclear Society*, September 25-27, 2013, Reus, Tarragona (Spain).
+Barrera, G., Dinoi, P., Cercos, J., Gonzalez, L., Guerrero, A., Beltran, F., & Moreno, A. (2013). Analysis of Seismic Sloshing of Coolant in the ELSY-LFR. In *39 Annual Meeting of Spanish Nuclear Society*, September 25-27, 2013, Reus, Tarragona (Spain).
 
 Cercos-Pita, J. L., Gonzalez, L. M., Moreno, A., Guerrero, A., & Salgado, S. (2014). Simulation of earthquake sloshing loads in a nuclear reactor. In *9th International SPHERIC SPH Workshop*.
 
@@ -46,7 +46,7 @@ Domínguez, J. M., Crespo, A. J. C., Fourtakas, G., Rogers, B. D., Cercós-Pita,
 
 Cercos-Pita, J. L., Colagrossi, A., & Souto-Iglesias, A. (2016, June). Low Reynolds Flow Past a Circular Cylinder Close to a Free-Surface With Vertical Motion Dynamics. *In International Conference on Offshore Mechanics and Arctic Engineering* (Vol. 49934, p. V002T08A025). American Society of Mechanical Engineers.
 
-Cercos-Pita, J.L. , http://www.concursosoftwarelibre.org/1314/proyectos/49.htmlZisis, I. , Messahel, R. , & Calderon-Sanchez, J. AQUAgpusph: The SPH of the researchers, by the researchers, to the researchers. (2017) In *12th International SPHERIC Workshop*, Ourense, Spain.
+Cercos-Pita, J.L., Zisis, I. , Messahel, R. , & Calderon-Sanchez, J. AQUAgpusph: The SPH of the researchers, by the researchers, to the researchers. (2017) In *12th International SPHERIC Workshop*, Ourense, Spain.
 
 Calderon-Sanchez, J., Duque, D., Souto-Iglesias, A. A single-phase SPH model for evaporation and condensation phenomena (2017) In *12th International SPHERIC Workshop*, Ourense, Spain.
 
@@ -58,7 +58,7 @@ Cercos-Pita, J.L., Macia, F. & Calderon-Sanchez, J. Generalized Boundary Local C
 nates: Application to the computation of forces in a Boundary Integral SPH formulation
 (2018). In *13th International SPHERIC Workshop*, Galway, Ireland.
 
-Calderon-Sanchez, J.http://www.concursosoftwarelibre.org/1314/proyectos/49.html, González, L.M., Marrone, S., Colagrossi, A., Gambioli, F. A SPH simulation of the sloshing phenomenon inside fuel tanks of the aircraft wings (2019). In *14th International SPHERIC Workshop*, Exeter, United Kingdom.
+Calderon-Sanchez, J., González, L.M., Marrone, S., Colagrossi, A., Gambioli, F. A SPH simulation of the sloshing phenomenon inside fuel tanks of the aircraft wings (2019). In *14th International SPHERIC Workshop*, Exeter, United Kingdom.
 
 ## Other media
 
