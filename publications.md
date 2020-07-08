@@ -38,13 +38,15 @@ Barrera, G., Dinoi, P., Cercos, J., Gonzalez, L., Guerrero, A., Beltran, F., & M
 
 Cercos-Pita, J. L., Gonzalez, L. M., Moreno, A., Guerrero, A., & Salgado, S. (2014). Simulation of earthquake sloshing loads in a nuclear reactor. In *9th International SPHERIC SPH Workshop*.
 
-Cercos-Pita, J. L., Bulian, G., & Souto-Iglesias, A. (2015, May). Time domain assessment of nonlinear coupled ship motions and sloshing in free surface tanks. In *International Conference on Offshore Mechanics and Arctic Engineering* (Vol. 56475, p. V001T01A039). American Society of Mechanical Engineers.
+Cercos-Pita, J. L., Bulian, G., & Souto-Iglesias, A. (2015, May). Time domain assessment of nonlinear coupled ship motions and sloshing in free surface tanks. In *International Conference on Offshore Mechanics and Arctic Engineering* (Vol. 56475, p. V001T01A039). American Society of Mechanical Engineers. [PDF](http://canal.etsin.upm.es/aquagpusph/gallery/galleries/file_uploader/OMAE_2015.pdf)
 
-Cercos Pita, J. L., Souto Iglesias, A., & Bulian, G. (2015). SHIXDOF-AQUAgpusph: nonlinear coupled ship motions and sloshing in free surface tanks. In *Proceedings of the 10th SPHERIC International Workshop* (pp. 288-295).
+Cercos Pita, J. L., Souto Iglesias, A., & Bulian, G. (2015). SHIXDOF-AQUAgpusph: nonlinear coupled ship motions and sloshing in free surface tanks. In *Proceedings of the 10th SPHERIC International Workshop* (pp. 288-295). [PDF](http://canal.etsin.upm.es/aquagpusph/gallery/galleries/file_uploader/SPHERIC_2015.pdf)
 
 Domínguez, J. M., Crespo, A. J. C., Fourtakas, G., Rogers, B. D., Cercós-Pita, J. L., & Vacondio, R. (2015, June). Evaluation of reliability and efficiency of different boundary conditions in an SPH code. *In Proceedings of the 10th SPHERIC International Workshop*.
 
 Cercos-Pita, J. L., Colagrossi, A., & Souto-Iglesias, A. (2016, June). Low Reynolds Flow Past a Circular Cylinder Close to a Free-Surface With Vertical Motion Dynamics. *In International Conference on Offshore Mechanics and Arctic Engineering* (Vol. 49934, p. V002T08A025). American Society of Mechanical Engineers.
+
+Cercos-Pita, J. L., Antuono, M., Colagrossi, A., & Souto-Iglesias, A. (2016, June). Consistency issues on SPH energy conservation when simulating viscous flows around solid bodies. In *Proceedings of the 11th SPHERIC International Workshop*. [Link](http://canal.etsin.upm.es/aquagpusph/presentations/Spheric2016/#/)
 
 Cercos-Pita, J.L., Zisis, I. , Messahel, R. , & Calderon-Sanchez, J. AQUAgpusph: The SPH of the researchers, by the researchers, to the researchers. (2017) In *12th International SPHERIC Workshop*, Ourense, Spain.
 
