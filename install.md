@@ -31,6 +31,8 @@ After installing [Git](https://git-scm.com) in your system, you can download AQU
 
 git clone "https://gitlab.com/sanguinariojoe/aquagpusph.git"
 
+which will create an `aquagpusph` folder, will all the sources inside.
+
 ## Installing dependencies
 
 AQUAgpusph has a number of dependencies that should be satisfied before compiling it:
@@ -53,15 +55,31 @@ Almost all the dependencies can be installed by means of the package manager of 
 
 ## Compiling
 
-AQUAgpusph can be compiled either in the 3D version (which will generate an executable called AQUAgpusph) or in the 2D one (which will generate an executable called AQUAgpusph2D). Both versions can be compiled/installed in the same system. To do that, just compile the 3D version as described in this document, subsequently repeating the process toggling `-DAQUAGPUSPH_3D=OFF` CMake flag.
-
-Hence, to compile AQUAgpusph (3D version) you can type (without superuser privileges):
+AQUAgpusph can be compiled either in the 3D version (which will generate an executable called AQUAgpusph) or in the 2D one (which will generate an executable called AQUAgpusph2D). Both versions can be compiled/installed in the same system. To this end you can type (without superuser privileges):
 
 ```bash
-cd aquagpusph && 
-cmake -DAQUAGPUSPH_3D=ON -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr . && 
+mkdir aquagpusph.gcc &&
+cd aquagpusph.gcc &&
+cmake -DAQUAGPUSPH_3D=ON -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr ../aquagpusph && 
+make &&
+cmake -DAQUAGPUSPH_3D=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr ../aquagpusph && 
 make
 ```
+
+which will create an `aquagpusph.gcc` folder, besides the original sources one, `aquagpusph`.
+Both 3D and 2D executables can be found in the `bin/`.
+
+>>>
+**Note**
+
+Since AQUAgpusph 4.1.0 in-source buildings are disabled.
+>>>
+
+>>>
+**Note for developers**
+
+AQUAgpusph tests can be executed typing `make test`
+>>>
 
 ## Testing
 
