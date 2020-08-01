@@ -29,7 +29,9 @@ pacman -Suy git
 
 After installing [Git](https://git-scm.com) in your system, you can download AQUAgpusph typing (this time superuser is not required):
 
+```bash
 git clone "https://gitlab.com/sanguinariojoe/aquagpusph.git"
+```
 
 which will create an `aquagpusph` folder, will all the sources inside.
 
