@@ -23,19 +23,46 @@ Some pieces of software should be installed before addressing the AQUAgpusph com
 
 #### git
 
-https://git-scm.com/download/win
+Download the git installer from [here](https://git-scm.com/download/win). The installation is pretty straightforward. Just remember to check the following options:
+
+* Add git to the PATH for all users
+* Enable git GUI here
+* Enable git bash here
 
 #### CMake
 
-https://cmake.org/download/
+You can download CMake [here](https://cmake.org/download/). This installation is also quite simple, but be sure again to check the option to add CMake to the PATH for all users.
 
 #### Visual Studio
 
-https://visualstudio.microsoft.com/vs/community/
+This would take a bit longer. You can download Visual Studio (Community Edition, which is free) from [here](https://visualstudio.microsoft.com/vs/community/).
 
-#### VIM
+At some point you must select the components to install. We need the "Desktop development with C++" and the "Linux development with C++" workbenches. On top of that, we should add the CLang tools in the panel of the right side.
 
-https://github.com/vim/vim-win32-installer/releases
+![vsstudio_001](uploads/e44e93c7ce108dbb24794f606af5965b/vsstudio_001.png)
+![vsstudio_002](uploads/cf994795d9153a139ff13b540c239e9c/vsstudio_002.png)
+
+#### LLVM
+
+Even though Visual Studio has installed its own LLVM  & CLang tools set, we are installing it in an independent way, so its libraries will be available for other programs. To this end, visit the [LLVM downloads page](https://github.com/llvm/llvm-project/releases/) and download the LLVM windows installer of the latest release. The installer will guide you through the process. As usual, if you are asked about adding it to the PATH, do that.
+
+#### Python and numpy
+
+To install Python just head to the [downloads web page](https://www.python.org/downloads/) and get the latest version. Execute the installer and follow the process, checking the option to add it to the PATH for all users.
+
+To install numpy, we are using pip. Pip is deployed within the most recent versions of Python. Thus you can open a cmd (just type cmd in the bottom-left windows search engine), and then type
+
+`python -m pip install --upgrade pip`
+
+If you already have pip, it will be upgraded. If you received an error saying "**No module named pip**", then you need to install it. You can read how to do that [here](https://pip.pypa.io/en/stable/installation/)
+
+Finally you can install numpy typing
+
+`python -m pip install numpy`
+
+#### xxd
+
+xxd is included within the vim package. Thus you can just download **the zip file** from [here](https://github.com/vim/vim-win32-installer/releases), and extract anywhere. Then, inside the extracted folder you will find xxd under the "vimXX" subfolder, with XX the vim version. Copy the xxd.exe to the C:\aquagpusph\bin folder you created before.
 
 #### Xerces-C
 
