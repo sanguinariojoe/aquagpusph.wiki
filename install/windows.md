@@ -66,7 +66,21 @@ xxd is included within the vim package. Thus you can just download **the zip fil
 
 #### Xerces-C
 
-https://xerces.apache.org/xerces-c/download.cgi
+Download the latest version ZIP file from [here](https://xerces.apache.org/xerces-c/download.cgi), and extract it in C:\aquagpusph.tmp, in such a way you have a folder named C:\aquagpusph.tmp\xerces-c-X.Y.Z, with X.Y.Z the version of the package.
+
+Besides that folder, create a new one with the .build prefix, i.e. C:\aquagpusph.tmp\xerces-c-X.Y.Z.build (conveniently replace X.Y.Z with your specific downloaded version).
+
+Now run CMake. In the source code path (top box) set C:\aquagpusph.tmp\xerces-c-X.Y.Z, and in the build binaries path (third box) set C:\aquagpusph.tmp\xerces-c-X.Y.Z.build.
+
+![xerces_001](uploads/3f45f0501601821f602f03d380cf5f84/xerces_001.png)
+
+CMake will prompt for the compilation options. Use the following ones:
+
+![xerces_002](uploads/8c5ab0ded5d6a619750d8c03d179396e/xerces_002.png)
+
+The Visual Studio version may obviously differs. When the configuration process is finished, a lot of new options will be available. We want to set the installation path, i.e. the CMAKE_INSTALL_PREFIX option, to C:\aquagpusph.
+
+
 
 #### MuParser
 
