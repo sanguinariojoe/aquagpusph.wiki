@@ -45,18 +45,7 @@ If you are using AQUAgpusph or it helped you in any other way, please cite the f
 
 * Cercos-Pita, J. L. (2015). AQUAgpusph, a new free 3D SPH solver accelerated with OpenCL. Computer Physics Communications, 192, 295-312.
 
-Also, AQUAgpusph has been housing some other works that you might be interested on:
-
-* Cercos-Pita, J. L., Duque, D., Merino-Alonso, P. E., & Calderon-Sanchez, J. (2024). Boundary conditions for SPH through energy conservation. Computers & Fluids, 285, 106454.
-* Monge-Gapper, J. G., Calderon-Sanchez, J., & Serrano-Pacheco, A. (2024). Multiphase simulations of nonlinear fluids with SPH. Computational Particle Mechanics, 1-21.
-* Cercos-Pita, J. L., Merino-Alonso, P. E., Calderon-Sanchez, J., & Duque, D. (2023). The role of time integration in energy conservation in Smoothed Particle Hydrodynamics fluid dynamics simulations. European Journal of Mechanics-B/Fluids, 97, 78-92.
-* Martinez-Carrascal, J., Pizzoli, M., Saltari, F., Mastroddi, F., & González-Gutiérrez, L. M. (2023). Sloshing reduced-order model trained with Smoothed Particle Hydrodynamics simulations. Nonlinear Dynamics, 111(22), 21099-21115.
-* Calderon-Sanchez, J., Martinez-Carrascal, J., Gonzalez-Gutierrez, L. M., & Colagrossi, A. (2021). A global analysis of a coupled violent vertical sloshing problem using an SPH methodology. Engineering Applications of Computational Fluid Mechanics, 15(1), 865-888.
-* Calderon-Sanchez, J., Cercos-Pita, J. L., & Duque, D. (2019). A geometric formulation of the Shepard renormalization factor. Computers & Fluids, 183, 16-27.
-* Cercos-Pita, J. L., Antuono, M., Colagrossi, A., & Souto-Iglesias, A. (2017). SPH energy conservation for fluid–solid interactions. Computer Methods in Applied Mechanics and Engineering, 317, 771-791.* Serván-Camas, B., Cercós-Pita, J. L., Colom-Cobb, J., García-Espinosa, J., & Souto-Iglesias, A. (2016). Time domain simulation of coupled sloshing–seakeeping problems by SPH–FEM coupling. Ocean Engineering, 123, 383-396.
-* Cercos Pita, J. L., Souto Iglesias, A., & Bulian, G. (2015). SHIXDOF-AQUAgpusph: nonlinear coupled ship motions and sloshing in free surface tanks.
-
-If you have published a paper using AQUAgpusph and you want to get listed here please [submit an issue](https://gitlab.com/sanguinariojoe/aquagpusph/-/issues).
+You can find a more comprehesive list of publications and media related to AQUAgpusph [here](publications)
 
 
 # AQUAgpusph: A free SPH software accelerated with OpenCL
