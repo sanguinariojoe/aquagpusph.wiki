@@ -20,9 +20,23 @@ Bulian, G., & Cercos-Pita, J. L. (2018). Co-simulation of ship motions and slosh
 
 Calderon-Sanchez, J., Cercos-Pita, J. L., & Duque, D. (2019). A geometric formulation of the Shepard renormalization factor. *Computers & Fluids*, 183, 16-27.
 
+Calderon-Sanchez, J., Martinez-Carrascal, J., Gonzalez-Gutierrez, L. M., & Colagrossi, A. (2021). A global analysis of a coupled violent vertical sloshing problem using an SPH methodology. *Engineering Applications of Computational Fluid Mechanics*, 15(1), 865-888.
+
+Martinez-Carrascal, J., Pizzoli, M., Saltari, F., Mastroddi, F., & González-Gutiérrez, L. M. (2023). Sloshing reduced-order model trained with Smoothed Particle Hydrodynamics simulations. *Nonlinear Dynamics*, 111(22), 21099-21115.
+
+Cercos-Pita, J. L., Merino-Alonso, P. E., Calderon-Sanchez, J., & Duque, D. (2023). The role of time integration in energy conservation in Smoothed Particle Hydrodynamics fluid dynamics simulations. *European Journal of Mechanics-B/Fluids*, 97, 78-92.
+
+Monge-Gapper, J. G., Calderon-Sanchez, J., & Serrano-Pacheco, A. (2024). Multiphase simulations of nonlinear fluids with SPH. *Computational Particle Mechanics*, 1-21.
+
+Cercos-Pita, J. L., Duque, D., Merino-Alonso, P. E., & Calderon-Sanchez, J. (2024). Boundary conditions for SPH through energy conservation. *Computers & Fluids*, 285, 106454.
+
 ## PhD Thesis
 
 Cercos-Pita, J. L. (2016). A novel generalized diffusive SPH model: Theoretical analysis and 3D HPC implementation. *Universidad Politécnica De Madrid*.
+
+Calderon-Sanchez, J. (2020). Numerical studies of the sloshing phenomenon using the Smoothed Particle Hydrodynamics (SPH) method. *Universidad Politécnica De Madrid*.
+
+Merino Alonso, P. E. (2023). Numerical modeling of impulsive loads using the Smoothed Particle Hydrodynamics method. *Universidad Politécnica De Madrid*.
 
 ## Books
 

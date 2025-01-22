@@ -47,7 +47,6 @@ If you are using AQUAgpusph or it helped you in any other way, please cite the f
 
 You can find a more comprehesive list of publications and media related to AQUAgpusph [here](publications)
 
-
 # AQUAgpusph: A free SPH software accelerated with OpenCL
 
 ## AQUAgpusph is a free SPH solver developed by the CEHINAV group.
