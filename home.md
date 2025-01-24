@@ -2,6 +2,8 @@
 
 Welcome to the wiki of AQUAgpusph, the SPH of the researchers, by the researchers and for the researchers.
 
+If you are visitng this wiki on GitHUB, we strongly recommend you to browse the [gitlab one instead](https://gitlab.com/sanguinariojoe/aquagpusph/-/wikis/home).
+
 AQUAgpusph is a [Smoothed-Particle Hydrodynamics (SPH)](https://en.wikipedia.org/wiki/Smoothed-particle_hydrodynamics) simulation tool, accelerated by OpenCL and featuring a huge customizability, at a point that some other methods like [Lattice Boltzmann Method (LBM)](https://en.wikipedia.org/wiki/Lattice_Boltzmann_methods) pipelines have been implemented.
 
 If you are a SPH researcher and you need to deal with new formulations, AQUAgpusph is your solver! AQUAgpusph is also a nice solver if you need to deal with complex geometries on a simple way.

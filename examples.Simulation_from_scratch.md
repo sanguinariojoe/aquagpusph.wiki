@@ -1,7 +1,7 @@
 # Create a simulation from scratch
 
 ![Video of the simulation to be created](images/custom_sim_video.webm)
-<<Video(images/custom_sim_video.webm)[, auto=true]>>
+[Link to the video (which does not work on GitHUB)](images/custom_sim_video.webm)
 
 In this section we are generating a CFD simulation of a relatively complex tank
 from scratch.
