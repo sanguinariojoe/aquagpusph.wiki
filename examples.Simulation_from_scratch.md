@@ -1,6 +1,6 @@
 # Create a simulation from scratch
 
-![Video of the simulation to be created](../images/custom_sim_video.webm)
+![Video of the simulation to be created](images/custom_sim_video.webm)
 
 In this section we are generating a CFD simulation of a relatively complex tank
 from scratch.
@@ -12,9 +12,9 @@ On the following figures it can be shown the sketch of a quarter of the tank,
 as well as a 3D view of the tank, both carried out with
 the 3D parametric free software, [FreeCAD](https://www.freecad.org/):
 
-![Sketch](https://gitlab.com/sanguinariojoe/aquagpusph/wikis/images/custom_sim_sketch.png)
+![Sketch](images/custom_sim_sketch.png)
 
-![3D view of the geometry](https://gitlab.com/sanguinariojoe/aquagpusph/wikis/images/custom_sim_3d_view_tank.png)
+![3D view of the geometry](images/custom_sim_3d_view_tank.png)
 
 We are carrying this this task on 3 phases:
 
@@ -92,7 +92,7 @@ So we can select the horizontal line and the ellipse arc, and use the
 After that we can remove the vertical line.
 The sketch should look like the following image:
 
-![Finished sketch](https://gitlab.com/sanguinariojoe/aquagpusph/wikis/images/custom_sim_001_sketch.png)
+![Finished sketch](images/custom_sim_001_sketch.png)
 
 The sketch is done. Feel free to press the `Esc` key, or the Close button on
 the Tasks panel.
@@ -136,7 +136,7 @@ Just launch GMSH and Open the exported step file.
 It is strongly recommended now to move the mouse cursor over the left point of
 the geometry, so we can know the dimensions of the tank:
 
-![The geometry opened with GMHS](https://gitlab.com/sanguinariojoe/aquagpusph/wikis/images/custom_sim_002_open_in_gmsh.png)
+![The geometry opened with GMHS](images/custom_sim_002_open_in_gmsh.png)
 
 In this example, the geometry was exported on millimeters, and thus the
 coordinates of the left point are (-1275.14, 0, 0).
@@ -160,7 +160,7 @@ We can close that window and proceed to the mesh generation, by selecting on
 the left panel **Modules/Mesh/2D**.
 After a couple of seconds you probably have a nice mesh for your boundary:
 
-![The surface mesh](https://gitlab.com/sanguinariojoe/aquagpusph/wikis/images/custom_sim_003_surface_mesh.png)
+![The surface mesh](images/custom_sim_003_surface_mesh.png)
 
 So use **File/Save Mesh** to export it.
 GMSH will generate a **tank.msh** file, please rename it as **tank-Shell.msh**.
