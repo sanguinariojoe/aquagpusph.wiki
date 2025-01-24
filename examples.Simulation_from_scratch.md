@@ -664,6 +664,13 @@ renormalization factor.
 However, the consistent way to get the pressure along the wall, when
 conservative boundaries are considered, is to use a renormalization factor of
 2.
+The script should produce a plot similar to the following one:
+
+![The surface mesh](images/custom_sim_004_plot.png)
+
+After the initial shock --caused by the sudden change from null angular
+velocity to the maximum one-- the pressure field quickly converges and a smooth
+signal is retrieved.
 
 To produce the animation we are using [Paraview](https://www.paraview.org/).
 Once again, this is not meant as a tutorial of Paraview, but a summary of the
