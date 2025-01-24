@@ -11,4 +11,4 @@ You can learn more on how the [AQUAgpusph input XML files work](XML).
 AQUAgpusph provides the following XML files to use on your simulations, the
 so-called presets:
 
- - [basic.xml](presets/basic.xml)
+ - [basic.xml](presets.basic.xml)
