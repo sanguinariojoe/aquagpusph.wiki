@@ -56,7 +56,7 @@ available [presets](presets).
 After that you are probably interested on reading how to
 [create a simulation from scratch](examples.Simulation_from_scratch)
 --considering a compex geometry-- and how to
-[edit the pipeline](Edit_pipeline) to add new functionality.
+[edit the pipeline](examples.Edit_pipeline) to add new functionality.
 
 # Citing
 
