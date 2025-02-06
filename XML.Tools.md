@@ -88,7 +88,7 @@ the different kind of variables --[Scalars](XML.Variables#Scalars) or
   - [Setting a Scalar value](XML.Tools.set_scalar)
   - [Setting an Array constant value](XML.Tools.set)
   - [Copy Arrays](XML.Tools.copy)
-  - [Reduce an Array to a Scalar](XML.Tools.reduce)
+  - [Reduce an Array to a Scalar](XML.Tools.reduction)
   - [OpenCL kernels to set values on Arrays](XML.Tools.kernel)
 * Special
   - [Link-List to can compute interactions](XML.Tools.link-list)

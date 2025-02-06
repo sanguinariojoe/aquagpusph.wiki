@@ -59,8 +59,10 @@ It does not matter the order they are written on the file.
 
 An optional attribute `prefix` can be set, so all [tools](#Tools) defined on the
 included files are renamed inserting the prefix at the beggining.
-This might be very handy to include the same preset several times, but operating
-with different variables.
+If an XML file is included with a prefix, all its includes are considering the
+same prefix by default.
+Prefixes might be very handy to include the same preset several times, but
+operating with different variable values --e.g. several symmetry planes--.
 
 ## Settings
 

@@ -20,5 +20,5 @@ See for instance the following `set` tool XML element:
 <Tool action="insert" after="Sort" type="set" name="cfd Reinit grad_p" in="grad_p" value="VEC_ZERO"/>
 ```
 
-That tool, to be executed after another tool called "Sort", will set the all
-zeroes on the [Array variable](XML.Variables) "grad_p".
+That tool, enqueued after another tool called "Sort", will set all zeroes on the
+[Array variable](XML.Variables) "grad_p".

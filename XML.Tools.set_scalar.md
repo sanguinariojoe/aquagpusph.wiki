@@ -62,3 +62,8 @@ to the very same Scalar "t".
 Scalars with several components --e.g. `vec4` types-- can be also accessed by
 appending one of the follwing suffixes to the variable name:
 `_x`, `_y`, `_z`, `_w`, `_xx`, `_xy`, `_xz`, `_xw`.
+
+When mathematical expressions have to be written on an XML file, some attention
+shall be paid on the reserved symbols.
+For instance, the symbol `<` shall be replaced by `&lt;`, and the symbol `>`
+shall be replaced by `&gt;`
