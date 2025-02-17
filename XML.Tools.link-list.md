@@ -5,13 +5,13 @@ offered.
 This tool is carrying out several tasks to achieve its goal:
 
 First, the Link-List tool is computing the corners of the box that contains the
-full set of particles:
+full set of particles
 
 ![Box sizing](images/link-list.001.svg)
 
 Second, the box is divided on cells of lenght $`s \cdot h`$, with $`s`$ the
 kernel support and $`h`$ the kernel characteristic length --`support` and `h`
-[Scalar variables](XML.Variables)--:
+[Scalar variables](XML.Variables)--
 
 ![Cells](images/link-list.002.svg)
 
@@ -48,7 +48,7 @@ The following optional attributes can be set:
 Following an example of a `link-list` tool XML element:
 
 ```
-<Tool action="insert" before="some marker" type="link-list" in="r_in" />
+<Tool action="insert" before="some marker" name="link-list tool" type="link-list" in="r_in" />
 ```
 
 Once the Link-List is computed, for efficiency purposes, it is strongly

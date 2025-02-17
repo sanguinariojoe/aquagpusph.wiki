@@ -140,6 +140,10 @@ The required attributes are:
 - `device`: The OpenCL device within that platform
 - `type`: Either `ALL`, `CPU`, `GPU`, `ACCELERATOR` or `DEFAULT`. See [the OpenCL list of supported device_types](https://registry.khronos.org/OpenCL/specs/3.0-unified/html/OpenCL_API.html#device-types-table)
 
+There are also two optional attributes:
+
+- `addr_bits`: Either 32 or 64. 32 by default.
+
 Each time this element is added a new device is addded to the list of available
 devices to use by the AQUAgpusph spawned processes.
 

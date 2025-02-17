@@ -65,6 +65,19 @@ types can be considered:
 - `vec`: `vec2` in 2D, `vec4` in 3D
 - `dvec`: `dvec2` in 2D, `dvec4` in 3D
 - `matrix`: 2x2 (2D) or 4x4 (3D) matrix of `float`. This type cannot only be defined as an array (see below).
+- `int32`: Alias of `int`.
+- `int64`: Alias of `long`.
+- `uint32`: Alias of `unsigned int`.
+- `uint64`: Alias of `unsigned long`.
+- `size_t`: Alias of `uint32` if the computational device is 32 bits, `uint64` otherwise (see [the device settings](XML#Device)).
+- `ssize_t`: Alias of `int32` if the computational device is 32 bits, `int64` otherwise (see [the device settings](XML#Device)).
+- `svec`, `svec2`, `svec3`, `svec4`, `svec8`: Aliases for `uivec` types if the computational device is 32 bits, `ulvec` otherwise (see [the device settings](XML#Device)).
+- `ssvec`, `ssvec2`, `ssvec3`, `ssvec4`, `ssvec8`: Aliases for `ivec` types if the computational device is 32 bits, `lvec` otherwise (see [the device settings](XML#Device)).
+- `fvec`, `fvec2`, `fvec3`, `fvec4`, `fvec8`: Aliases for `vec` types.
+- `int2`, `int3`, `int4`, `int8`: Aliases for `ivec` types.
+- `uint2`, `uint3`, `uint4`, `uint8`: Aliases for `uivec` types.
+- `float2`, `float3`, `float4`, `float8`: Aliases for `vec` types.
+- `double2`, `double3`, `double4`, `double5`: Aliases for `dvec` types.
 
 In AQUAgpusph [scalar](#Scalars) and [array](#Arrays) variables can be defined.
 
