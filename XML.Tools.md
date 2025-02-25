@@ -98,10 +98,11 @@ the different kind of variables --[Scalars](XML.Variables#Scalars) or
   - [Execute a Python script](XML.Tools.python)
   - [Execute an installable C++ tool](XML.Tools.installable)
 * Reports
-  - [Print Scalars on the terminal prompt](report_screen)
-  - [Print Scalars to a file](report_file)
-  - [Print Arrays to files](report_particles)
-  - [Print performance detils](report_performance)
+  - [Print Scalars on the terminal prompt](XML.Tools.reports#Screen_report)
+  - [Print Scalars to a file](XML.Tools.reports#File_report)
+  - [Print Arrays to files](XML.Tools.reports#Array_dump)
+  - [Save snapshots to files](XML.Tools.reports#Particles_report)
+  - [Print performance details](XML.Tools.reports#Performance_report)
 
 There is an additional type of tool, called `dummy`, which is actually void,
 i.e. it is not executing any operation.
