@@ -1,75 +1,94 @@
 # Introduction
 
-Even though AQUAgpusph can be compiled in a wide variety of Operating Systems, we are just officially supporting GNU/Linux based ones.
+Even though AQUAgpusph can be compiled in a wide variety of Operating Systems, just GNU/Linux and Windows are supported.
 
-# Precompiled packages
+# Automatic installers
 
-Currently AQUAgpusph is not providing precompiled packages.
-Installing from the source code
+Automatic installers are provided for the following Operating Systems:
 
-# Latest version
+ - [Windows x64](install.windows)
+ - [Arch/GNU/Linux](install.arch)
+ 
+# Compiling from sources
 
 ## General
 
-AQUAgpusph, and SPH methodology in general, is still in heavily development, and therefore the latest "master" version, is always recommended. Indeed, such version has the newest features, becoming unfortunately more prone to bugs.
+Here the compilation process is documented for GNU/Linux, although a similar
+process can be followed on other Operating Systems.
 
-## Downloading
+## Download
 
-To download AQUAgpusph you must install [Git](https://git-scm.com) in your system, an excellent free and open source distributed version control system. In [GNU/Linux/Debian](https://www.debian.org) based Operating Systems you can type the following command (as superuser):
+You can download AQUAgpusph either with git or directly on the
+[releases page](https://github.com/sanguinariojoe/aquagpusph/releases).
 
-```bash
-apt-get install git
-```
-
-While in [GNU/Linux/Arch](https://www.archlinux.org) based systems you can type:
-
-```bash
-pacman -Suy git
-```
-
-After installing [Git](https://git-scm.com) in your system, you can download AQUAgpusph typing (this time superuser is not required):
-
-```bash
-git clone "https://gitlab.com/sanguinariojoe/aquagpusph.git"
-```
-
-which will create an `aquagpusph` folder, will all the sources inside.
+Either way, we are assuming that you have downloaded AQUAgpusph soures --and
+uncompressed them-- on the folder `$HOME/aquagpusph`.
+Obviously, different folders can be considered if the commands below are
+appropriately edited.
 
 ## Installing dependencies
 
-AQUAgpusph has a number of dependencies that should be satisfied before compiling it:
+After downloading AQUAgpusph, several dependencies should be installed before
+compiling it:
 
 * [CMake](http://www.cmake.org)
+* [Vim](https://www.vim.org) (Actually, just xxd is required)
 * [Python](http://www.python.org)
 * [NumPy](http://www.numpy.org)
 * [Xerces-C](http://xerces.apache.org/xerces-c)
 * [OpenCL](http://www.khronos.org/opencl)
 * [muparser](http://muparser.beltoforion.de)
 * [Eigen3](http://eigen.tuxfamily.org)
-* [LLVM](http://llvm.org) (>= 3.5)
-* [CLang](http://clang.llvm.org) (>= 3.5)
 * [VTK](http://www.vtk.org) (Optional, but strongly recommended)
-* [Ncurses](http://www.gnu.org/software/ncurses/ncurses.html) (Optional)
-* [ParaView](http://www.paraview.org) (Optional)
-* [matplotlib](http://matplotlib.org) (Optional)
 
-Almost all the dependencies can be installed by means of the package manager of your favorite GNU/Linux distribution.
-
-## Compiling
-
-AQUAgpusph can be compiled either in the 3D version (which will generate an executable called AQUAgpusph) or in the 2D one (which will generate an executable called AQUAgpusph2D). Both versions can be compiled/installed in the same system. To this end you can type (without superuser privileges):
+Almost all the dependencies can be installed by means of the package manager of
+your GNU/Linux distribution.
+For instance, on Debian/GNU/Linux --and derivatives, like Ubuntu/GNU/Linux-- you can type:
 
 ```bash
-mkdir aquagpusph.gcc &&
-cd aquagpusph.gcc &&
-cmake -DAQUAGPUSPH_3D=ON -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr ../aquagpusph && 
-make &&
-cmake -DAQUAGPUSPH_3D=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr ../aquagpusph && 
-make
+sudo apt install cmake xxd python3-dev python3-numpy libxerces-c-dev ocl-icd-opencl-dev libmuparser-dev libeigen3-dev libvtk9-dev
 ```
 
-which will create an `aquagpusph.gcc` folder, besides the original sources one, `aquagpusph`.
-Both 3D and 2D executables can be found in the `bin/`.
+While on Arch/GNU/Linux --and derivatives, like Manjaro/GNU/Linux-- you can type:
+
+```bash
+sudo pacman -S cmake vim python python-numpy xerces-c ocl-icd muparser eigen vtk
+```
+
+>>>
+**Note**
+
+Some packages might change their names
+>>>
+
+>>>
+**Note**
+
+Some other optional dependencies can be installed, like [Open MPI](https://www.open-mpi.org/) or [Project Chrono](https://projectchrono.org/)
+>>>
+
+>>>
+**Note**
+
+The commands above install an OpenCL ICD loader. However, you will still need
+to install OpenCL clients for your computational devices.
+On GNU/Linux installing and enabling
+[Rusticl](https://docs.mesa3d.org/rusticl.html) is highly recommended
+>>>
+
+## Compiling and installing
+
+To compile AQUAgpusph you can type:
+
+```bash
+mkdir $HOME/aquagpusph.gcc
+cd $HOME/aquagpusph.gcc
+cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DAQUAGPUSPH_USE_MPI=OFF -DAQUAGPUSPH_CHRONO_EXAMPLES=OFF $HOME/aquagpusph
+cmake --build . --config Release
+```
+
+which will create an `$HOME/aquagpusph.gcc` folder --Again, any other folder
+can be considered-- and compile AQUAgpusph inside.
 
 >>>
 **Note**
@@ -80,27 +99,13 @@ Since AQUAgpusph 4.1.0 in-source buildings are disabled.
 >>>
 **Note for developers**
 
-AQUAgpusph tests can be executed typing `make test`
+AQUAgpusph tests can be executed typing `ctest --output-on-failure`
 >>>
 
-## Testing
-
-AQUAgpusph can be tested without installing it, take a look on how to execute the [dam-break example](examples/3D/spheric_testcase2_dambreak).
-
-## Installing
-
-You can install AQUAgpusph executing as superuser the following command (execute it only if compilation process has finished without errors):
+Although AQUAgpusph can be used at this point, it is also possible to install
+it typing
 
 ```bash
-make install
+cd $HOME/aquagpusph.gcc
+cmake --install . --config Release
 ```
-
-Which is installing the software package at `/usr/share/aquagpusph` folder, the executable at `/usr/bin`, and the libraries at `/usr/lib`.
-
-# Old versions
-
-Several stable versions of AQUAgpusph have been released in the past, that can be downloaded. You are warned that, due to the fast evolution of AQUAgpusph, its dependencies and the SPH methodology in general, such versions may not work fine with latest GNU/Linux Distributions, or have several inconsistencies in the formulation implemented.
-
-The old versions are stored in Git tags, such that the same process described above can be followed, changing to the convenient branch before compiling the package.
-
-You can learn more about the Git tags [here](https://git-scm.com/book/en/v2/Git-Basics-Tagging).
