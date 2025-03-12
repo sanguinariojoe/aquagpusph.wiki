@@ -109,3 +109,12 @@ it typing
 cd $HOME/aquagpusph.gcc
 cmake --install . --config Release
 ```
+
+## OpenCL
+
+With the process described above you have a ready-to-work AQUAgpusph solver.
+However, AQUAgpusph needs OpenCL available platforms on your system to work.
+On GNU/Linux it is strongly recommended to install and enable
+[Rusticl](https://docs.mesa3d.org/rusticl.html) to this end, while on Windows
+you must install OpenCL ICDs yourself --see some hints
+[here](install.windows#Installing_OpenCL_ICDs)--
